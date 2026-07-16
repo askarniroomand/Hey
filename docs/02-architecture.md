@@ -92,7 +92,7 @@ SyncWorker ──POST/PUT──► API /v1/reminders
 
 ---
 
-## ۲.۶ جریان Dashti AI
+## ۲.۶ جریان DevDasht AI
 
 ```
 App ──POST /v1/ai/chat or /v1/ai/parse-reminder──► PHP AIService

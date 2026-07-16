@@ -5,7 +5,7 @@
 ### Q1 — MVP Production (فعلی)
 - Auth کامل + Onboarding
 - CRUD هشدار + آلارم تمام‌صفحه + TTS
-- Dashti AI chat + parse reminder
+- DevDasht AI chat + parse reminder
 - داشبورد کاربر
 - پنل ادمین کامل
 - FCM پایه
@@ -42,7 +42,7 @@
 | S2 | Auth + User | register/login/JWT, onboarding API+UI |
 | S3 | Reminders | CRUD, Room sync, AlarmManager |
 | S4 | Full-screen alarm | TTS, vibrate, snooze, done, boot reschedule |
-| S5 | Dashti AI | chat, parse, digest, personas |
+| S5 | DevDasht AI | chat, parse, digest, personas |
 | S6 | Admin panel | dashboard, users, ads, notif, AI center |
 | S7 | Polish | calendar, widget, ads client, charts |
 | S8 | Hardening | security audit, crashlytics, store listing, load test |

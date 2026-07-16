@@ -72,7 +72,7 @@ Base URL: `https://your-domain.com/api` (DocumentRoot → `backend/public`)
 
 | Method | Path | توضیح |
 |--------|------|--------|
-| POST | `/v1/ai/chat` | گفتگو با دشتی |
+| POST | `/v1/ai/chat` | گفتگو با Hey |
 | POST | `/v1/ai/parse-reminder` | NLP → ساختار هشدار |
 | GET/POST | `/v1/ai/digest?period=day\|week\|month` | خلاصه |
 | GET | `/v1/ai/habits` | عادت‌ها |

@@ -5,7 +5,7 @@
 # Hey AI
 ### دستیار هوشمند شخصی فارسی · برند **DevDasht**
 
-**Dashti AI** · یادآور NLP · تقویم سه‌گانه · آلارم غیرقابل‌نادیده
+**DevDasht AI** · یادآور NLP · تقویم سه‌گانه · آلارم غیرقابل‌نادیده
 
 <br/>
 
@@ -19,7 +19,7 @@
 [![Android](https://img.shields.io/badge/Android-Kotlin_%2B_Compose-3DDC84?style=flat-square&logo=android&logoColor=white)](android/)
 [![PHP](https://img.shields.io/badge/Backend-PHP_8.3-777BB4?style=flat-square&logo=php&logoColor=white)](backend/)
 [![MySQL](https://img.shields.io/badge/Database-MySQL_8-4479A1?style=flat-square&logo=mysql&logoColor=white)](database/)
-[![AI](https://img.shields.io/badge/AI-Dashti_AI-00BCD4?style=flat-square&logo=openai&logoColor=white)](docs/06-ai.md)
+[![AI](https://img.shields.io/badge/AI-DevDasht_AI-00BCD4?style=flat-square&logo=openai&logoColor=white)](docs/06-ai.md)
 [![RTL](https://img.shields.io/badge/UI-Persian_RTL-E91E63?style=flat-square)](#-ویژگی‌ها)
 [![Release](https://img.shields.io/github/v/release/askarniroomand/Hey?style=flat-square&color=7C4DFF)](https://github.com/askarniroomand/Hey/releases)
 [![Stars](https://img.shields.io/github/stars/askarniroomand/Hey?style=flat-square&color=FFC107)](https://github.com/askarniroomand/Hey/stargazers)
@@ -83,7 +83,7 @@ cd demo && python3 -m http.server 8080
 <tr>
 <td width="50%">
 
-### 🧠 Dashti AI
+### 🧠 DevDasht AI
 ثبت هشدار با **زبان طبیعی فارسی**  
 «فردا ساعت ۵ برو دکتر» → هشدار آماده
 
@@ -289,7 +289,7 @@ cd android
 | 03 | [ساختار پوشه‌ها](docs/03-folder-structure.md) |
 | 04 | [ERD](docs/04-erd.md) |
 | 05 | [API](docs/05-api.md) |
-| 06 | [Dashti AI](docs/06-ai.md) |
+| 06 | [DevDasht AI](docs/06-ai.md) |
 | 07 | [امنیت](docs/07-security.md) |
 | 08 | [Roadmap](docs/08-roadmap.md) |
 | — | [OpenAPI / Swagger](docs/openapi.yaml) |

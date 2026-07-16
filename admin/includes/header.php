@@ -21,7 +21,7 @@ $admin = admin_user();
     <nav class="navbar navbar-expand topbar px-3 py-2 border-bottom bg-white sticky-top">
       <button class="btn btn-link d-lg-none" id="sidebarToggle" type="button"><i class="bi bi-list fs-4"></i></button>
       <div class="ms-auto d-flex align-items-center gap-3">
-        <span class="text-muted small d-none d-md-inline">دستیار: <strong class="text-primary">دشتی AI</strong></span>
+        <span class="text-muted small d-none d-md-inline">دستیار: <strong class="text-primary">DevDasht AI</strong></span>
         <div class="dropdown">
           <a class="d-flex align-items-center text-decoration-none dropdown-toggle text-dark" href="#" data-bs-toggle="dropdown">
             <div class="avatar-circle"><?= e(mb_substr($admin['full_name'] ?? 'م', 0, 1)) ?></div>

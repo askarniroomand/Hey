@@ -70,7 +70,7 @@ require __DIR__ . '/includes/header.php';
 <div class="row g-3">
   <div class="col-lg-6">
     <div class="card card-soft h-100"><div class="card-body">
-      <h2 class="h6">تحلیل مدیر توسط دشتی</h2>
+      <h2 class="h6">تحلیل مدیر توسط Hey</h2>
       <p class="small text-muted">آمار کاربران، خطاها، تبلیغات و پیشنهاد بهینه‌سازی</p>
       <form method="post">
         <input type="hidden" name="csrf" value="<?= e(admin_csrf()) ?>">

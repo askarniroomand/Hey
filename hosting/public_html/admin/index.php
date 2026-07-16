@@ -86,7 +86,7 @@ require __DIR__ . '/includes/header.php';
             </span>
           </div>
         <?php endforeach; ?>
-        <a href="ai-center.php" class="btn btn-hey btn-sm w-100 mt-3">مرکز هوش مصنوعی دشتی</a>
+        <a href="ai-center.php" class="btn btn-hey btn-sm w-100 mt-3">مرکز هوش مصنوعی Hey</a>
       </div>
     </div>
   </div>

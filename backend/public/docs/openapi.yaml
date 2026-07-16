@@ -2,7 +2,7 @@ openapi: 3.0.3
 info:
   title: Hey API — DevDasht
   version: 1.0.0
-  description: REST API دستیار هوشمند Hey (Dashti AI)
+  description: REST API دستیار هوشمند Hey (DevDasht AI)
   contact:
     name: DevDasht
 servers:
@@ -124,7 +124,7 @@ paths:
         '201': { description: Created }
   /v1/ai/chat:
     post:
-      summary: گفتگو با دشتی
+      summary: گفتگو با Hey
       tags: [AI]
       security: [{ bearerAuth: [] }]
       requestBody:

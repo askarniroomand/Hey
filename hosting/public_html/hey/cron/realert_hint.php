@@ -32,7 +32,7 @@ foreach ($stale as $r) {
         $fcm->sendToTokens(
             $list,
             'یادآوری مجدد: ' . $r['title'],
-            'هنوز این کار انجام نشده. دشتی یادت انداخت 🌟',
+            'هنوز این کار انجام نشده. Hey یادت انداخت 🌟',
             ['type' => 'realert', 'reminder_id' => (string) $r['id']]
         );
     }

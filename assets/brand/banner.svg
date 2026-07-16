@@ -58,7 +58,7 @@
   <text x="80" y="130" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="22" font-weight="600" fill="#9AA3B5" letter-spacing="3">DEVDASHT · OPEN SOURCE</text>
   <text x="80" y="210" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="72" font-weight="800" fill="url(#title)">Hey AI</text>
   <text x="80" y="260" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="28" font-weight="500" fill="#E8ECF7">دستیار هوشمند شخصی فارسی</text>
-  <text x="80" y="310" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="20" fill="#9AA3B5">Dashti AI · تقویم سه‌گانه · آلارم چندلایه · Kotlin + PHP</text>
+  <text x="80" y="310" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="20" fill="#9AA3B5">DevDasht AI · تقویم سه‌گانه · آلارم چندلایه · Kotlin + PHP</text>
 
   <!-- Pills -->
   <g transform="translate(80,350)">

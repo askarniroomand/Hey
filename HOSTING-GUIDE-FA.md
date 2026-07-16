@@ -2,7 +2,7 @@
 
 **دامنه API/پنل:** https://lms.askarniroomand.ir  
 **پشتیبانی بازیابی حساب:** [@MRROBOT_DT](https://t.me/MRROBOT_DT)  
-**برند:** DevDasht · محصول: Hey · دستیار: دشتی AI
+**برند:** DevDasht · محصول: Hey · دستیار: DevDasht AI
 
 ---
 
@@ -133,7 +133,7 @@ Content-Type: application/json
 6. نسخه اپ
 7. تنظیمات
 8. مدیریت API / env
-9. مرکز هوش مصنوعی (دشتی)
+9. مرکز هوش مصنوعی (Hey)
 10. گزارش شمسی
 11. لاگ
 12. بکاپ
@@ -178,9 +178,9 @@ adb install -r ~/Desktop/Hey/Hey-debug.apk
 ### جریان‌های تست اپ
 
 1. ثبت‌نام (نام، موبایل، رمز، جنسیت، شهر)  
-2. Onboarding (شخصیت دشتی، تم، صدا)  
+2. Onboarding (شخصیت Hey، تم، صدا)  
 3. ثبت هشدار + تقویم شمسی  
-4. چت دشتی AI (نیاز به ONE_API_TOKEN روی سرور)  
+4. چت DevDasht AI (نیاز به ONE_API_TOKEN روی سرور)  
 5. «رمز را فراموش کرده‌ام» → تلگرام **@MRROBOT_DT**
 
 ---

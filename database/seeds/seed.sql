@@ -72,7 +72,7 @@ ON DUPLICATE KEY UPDATE name=VALUES(name);
 INSERT INTO settings (key_name, value, type, group_name, is_public) VALUES
 ('app_name', 'Hey', 'string', 'general', 1),
 ('brand_name', 'DevDasht', 'string', 'general', 1),
-('assistant_name', 'دشتی', 'string', 'ai', 1),
+('assistant_name', 'Hey', 'string', 'ai', 1),
 ('ai_model_default', 'gpt-4.1-nano', 'string', 'ai', 0),
 ('ai_model_advanced', 'gpt-4.1-mini', 'string', 'ai', 0),
 ('ai_daily_limit_user', '50', 'int', 'ai', 0),
