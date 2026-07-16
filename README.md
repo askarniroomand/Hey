@@ -4,9 +4,26 @@
 [![Android](https://img.shields.io/badge/Android-Kotlin%20%2B%20Compose-00BCD4.svg)](android/)
 [![PHP](https://img.shields.io/badge/Backend-PHP%208.3-777BB4.svg)](backend/)
 [![Demo](https://img.shields.io/badge/Demo-Live-success.svg)](https://askarniroomand.github.io/Hey/)
+[![Download APK](https://img.shields.io/badge/Download-APK%20v1.0.1-7C4DFF.svg)](releases/Hey-AI-v1.0.1-release.apk)
 
 > اپلیکیشن یادآور هوشمند فارسی با هوش مصنوعی اختصاصی **Dashti AI / DevDasht AI**  
 > Open Source · Production Ready · Android Native + PHP 8.3 + MySQL
+
+---
+
+## 📲 دانلود و نصب (APK)
+
+| | |
+|--|--|
+| **نسخه نمونه** | [Hey-AI-v1.0.1-release.apk](https://github.com/askarniroomand/Hey/raw/main/releases/Hey-AI-v1.0.1-release.apk) |
+| **GitHub Releases** | [Releases](https://github.com/askarniroomand/Hey/releases) |
+| **حداقل اندروید** | 8.0 (API 26) |
+
+1. لینک بالا را روی گوشی باز کنید و APK را دانلود کنید.
+2. در تنظیمات گوشی، **نصب از منابع ناشناس** را برای مرورگر فعال کنید.
+3. فایل را باز کرده و نصب کنید.
+
+> برای ورود، AI و همگام‌سازی باید بک‌اند سرور شما در دسترس باشد. جزئیات بیشتر: [releases/README.md](releases/README.md)
 
 ---
 

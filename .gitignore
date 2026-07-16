@@ -40,6 +40,8 @@ android/.cxx/
 *.ap_
 *.dex
 *.class
+# Sample/public install APKs (keep under releases/)
+!releases/*.apk
 
 # ─── Archives / packages ────────────────────────────────────
 *.zip
