@@ -1,0 +1,23 @@
+name: Pages Health
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "demo/**"
+      - "index.html"
+      - "README.md"
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify demo assets exist
+        run: |
+          test -f demo/index.html
+          test -f demo/logo.png
+          test -f index.html
+          test -f assets/brand/social-banner.jpg
+          echo "Demo assets OK"
