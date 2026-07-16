@@ -1,0 +1,29 @@
+RewriteEngine On
+
+# Security: block hidden files
+<IfModule mod_rewrite.c>
+  RewriteRule (^|/)\. - [F]
+</IfModule>
+
+# Serve static swagger & openapi
+RewriteRule ^swagger\.html$ - [L]
+RewriteRule ^docs/ - [L]
+
+# Force HTTPS (uncomment on production)
+# RewriteCond %{HTTPS} off
+# RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# Front controller
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ index.php [QSA,L]
+
+# Headers
+<IfModule mod_headers.c>
+  Header set X-Content-Type-Options "nosniff"
+  Header set X-Frame-Options "SAMEORIGIN"
+  Header set Referrer-Policy "strict-origin-when-cross-origin"
+  Header set X-XSS-Protection "1; mode=block"
+</IfModule>
+
+Options -Indexes

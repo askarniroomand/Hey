@@ -1,0 +1,24 @@
+erDiagram
+    roles ||--o{ admin_users : has
+    roles ||--o{ role_permissions : has
+    permissions ||--o{ role_permissions : has
+    users ||--o{ user_sessions : has
+    users ||--o{ user_devices : has
+    users ||--o{ user_settings : has
+    users ||--o{ reminders : owns
+    users ||--o{ categories : owns
+    users ||--o{ ai_conversations : has
+    users ||--o{ ai_messages : has
+    users ||--o{ notification_logs : receives
+    users ||--o{ activity_logs : generates
+    users ||--o{ files : uploads
+    users ||--o{ user_habits : has
+    users ||--o{ ai_usage : consumes
+    categories ||--o{ reminders : groups
+    reminders ||--o{ reminder_alerts : has
+    reminders ||--o{ reminder_attachments : has
+    reminders ||--o{ reminder_completions : has
+    ai_conversations ||--o{ ai_messages : contains
+    ads ||--o{ ad_impressions : tracks
+    notifications ||--o{ notification_logs : delivers
+    admin_users ||--o{ activity_logs : admin_actions

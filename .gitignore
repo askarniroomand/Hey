@@ -1,0 +1,71 @@
+# ─── OS / IDE ───────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.idea/
+*.iml
+.vscode/
+*.swp
+*~
+
+# ─── Secrets & environment (NEVER commit) ───────────────────
+**/.env
+**/.env.*
+!**/.env.example
+!**/config/.env.example
+!**/.env.example.*
+
+# Android secrets
+android/local.properties
+android/keystore.properties
+android/keystore/*.jks
+android/keystore/*.keystore
+android/keystore/*.p12
+android/**/google-services.json
+!android/**/google-services.json.example
+
+# Firebase / Google credentials
+**/service-account*.json
+**/firebase-adminsdk*.json
+**/google-credentials*.json
+**/*-credentials.json
+!**/google-services.json.example
+
+# ─── Build artifacts ────────────────────────────────────────
+android/.gradle/
+android/**/build/
+android/captures/
+android/.cxx/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# ─── Archives / packages ────────────────────────────────────
+*.zip
+*.tar
+*.tar.gz
+*.rar
+!hosting/**/*.md
+
+# ─── Runtime storage (logs, uploads, cache, backups) ────────
+**/storage/logs/*
+!**/storage/logs/.gitkeep
+**/storage/uploads/*
+!**/storage/uploads/.gitkeep
+**/storage/cache/*
+!**/storage/cache/.gitkeep
+**/storage/backups/*
+!**/storage/backups/.gitkeep
+*.log
+
+# ─── PHP / Composer ─────────────────────────────────────────
+vendor/
+composer.lock
+
+# ─── Misc ───────────────────────────────────────────────────
+*.tmp
+*.bak
+*.orig
+.phpunit.result.cache
+coverage/

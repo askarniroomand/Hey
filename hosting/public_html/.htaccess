@@ -1,0 +1,17 @@
+RewriteEngine On
+
+# Force HTTPS (اگر SSL دارید فعال بماند)
+# RewriteCond %{HTTPS} off
+# RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# Protect app source
+RewriteRule ^hey/ - [F,L]
+
+Options -Indexes
+
+DirectoryIndex index.php index.html
+
+<IfModule mod_headers.c>
+  Header set X-Content-Type-Options "nosniff"
+  Header set X-Frame-Options "SAMEORIGIN"
+</IfModule>

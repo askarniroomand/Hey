@@ -1,0 +1,203 @@
+openapi: 3.0.3
+info:
+  title: Hey API — DevDasht
+  version: 1.0.0
+  description: REST API دستیار هوشمند Hey (Dashti AI)
+  contact:
+    name: DevDasht
+servers:
+  - url: https://api.yourdomain.com
+    description: Production
+paths:
+  /v1/health:
+    get:
+      summary: Health ping
+      tags: [Health]
+      responses:
+        '200':
+          description: OK
+  /v1/auth/register:
+    post:
+      summary: ثبت‌نام
+      tags: [Auth]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [full_name, mobile, password]
+              properties:
+                full_name: { type: string }
+                mobile: { type: string, example: "09123456789" }
+                password: { type: string }
+                age: { type: integer }
+                gender: { type: string, enum: [male, female, prefer_not] }
+                city: { type: string }
+      responses:
+        '201': { description: Created }
+  /v1/auth/otp/send:
+    post:
+      summary: ارسال کد OTP
+      tags: [Auth]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [mobile]
+              properties:
+                mobile: { type: string, example: "09123456789" }
+                purpose: { type: string, enum: [login, register, reset_password, verify] }
+      responses:
+        '200': { description: OK }
+  /v1/auth/otp/verify:
+    post:
+      summary: تأیید OTP و ورود/ثبت‌نام
+      tags: [Auth]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [mobile, code]
+              properties:
+                mobile: { type: string }
+                code: { type: string }
+                purpose: { type: string }
+                full_name: { type: string }
+                new_password: { type: string }
+      responses:
+        '200': { description: OK }
+  /v1/auth/login:
+    post:
+      summary: ورود
+      tags: [Auth]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [mobile, password]
+              properties:
+                mobile: { type: string }
+                password: { type: string }
+                device_id: { type: string }
+                fcm_token: { type: string }
+      responses:
+        '200': { description: OK }
+  /v1/reminders:
+    get:
+      summary: لیست هشدارها
+      tags: [Reminders]
+      security: [{ bearerAuth: [] }]
+      parameters:
+        - in: query
+          name: page
+          schema: { type: integer }
+        - in: query
+          name: status
+          schema: { type: string }
+      responses:
+        '200': { description: OK }
+    post:
+      summary: ایجاد هشدار
+      tags: [Reminders]
+      security: [{ bearerAuth: [] }]
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [title, due_at]
+              properties:
+                title: { type: string }
+                due_at: { type: string }
+                priority: { type: string }
+                alerts:
+                  type: array
+                  items: { type: string }
+      responses:
+        '201': { description: Created }
+  /v1/ai/chat:
+    post:
+      summary: گفتگو با دشتی
+      tags: [AI]
+      security: [{ bearerAuth: [] }]
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [message]
+              properties:
+                message: { type: string }
+                conversation_id: { type: integer }
+      responses:
+        '200': { description: OK }
+  /v1/admin/dashboard:
+    get:
+      summary: داشبورد مدیر
+      tags: [Admin]
+      security: [{ bearerAuth: [] }]
+      responses:
+        '200': { description: OK }
+  /v1/admin/backups:
+    get:
+      summary: لیست بکاپ‌ها
+      tags: [Admin]
+      security: [{ bearerAuth: [] }]
+      responses:
+        '200': { description: OK }
+    post:
+      summary: بکاپ دستی
+      tags: [Admin]
+      security: [{ bearerAuth: [] }]
+      responses:
+        '201': { description: Created }
+  /v1/admin/roles:
+    get:
+      summary: نقش‌ها و دسترسی‌ها
+      tags: [Admin]
+      security: [{ bearerAuth: [] }]
+      responses:
+        '200': { description: OK }
+  /v1/admin/users/inactive:
+    get:
+      summary: کاربران غیرفعال
+      tags: [Admin]
+      security: [{ bearerAuth: [] }]
+      parameters:
+        - in: query
+          name: days
+          schema: { type: integer, default: 7 }
+      responses:
+        '200': { description: OK }
+  /v1/admin/ai/usage:
+    get:
+      summary: مصرف One-API
+      tags: [Admin]
+      security: [{ bearerAuth: [] }]
+      responses:
+        '200': { description: OK }
+  /v1/files/{id}:
+    get:
+      summary: دانلود/نمایش فایل
+      tags: [Files]
+      security: [{ bearerAuth: [] }]
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema: { type: integer }
+      responses:
+        '200': { description: File stream }
+components:
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+      bearerFormat: JWT
