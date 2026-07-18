@@ -1,26 +1,31 @@
 ---
 name: Bug report
-about: گزارش باگ / نقص
-title: "[Bug] "
-labels: bug
-assignees: ''
+about: Report a functional defect
+title: "bug: "
+labels: bug, needs-triage
 ---
 
-## توضیح
-<!-- چه اتفاقی افتاد؟ -->
+## Summary
+<!-- clear description -->
 
-## انتظار
-<!-- چه باید می‌شد؟ -->
-
-## مراحل بازتولید
+## Steps to reproduce
 1.
 2.
 3.
 
-## محیط
-- Android version:
-- App version:
-- Backend / hosting:
+## Expected
+## Actual
 
-## اسکرین‌شات / لاگ
-<!-- بدون قرار دادن توکن و رمز -->
+## Environment
+- App version / commit:
+- Android version / device (if app):
+- Backend PHP / MySQL (if API):
+- Install method: local / hosting / demo
+
+## Logs (redacted)
+```text
+```
+
+## Checklist
+- [ ] I searched existing issues
+- [ ] I removed tokens, passwords, and personal data

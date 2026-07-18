@@ -1,0 +1,30 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - "v*.*.*"
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Create GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          generate_release_notes: true
+          body: |
+            ## Hey AI ${{ github.ref_name }}
+
+            See [CHANGELOG.md](https://github.com/askarniroomand/Hey/blob/main/CHANGELOG.md).
+
+            - Live demo: https://askarniroomand.github.io/Hey/
+            - Install docs: INSTALL.md
+          files: |
+            releases/*.apk
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

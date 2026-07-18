@@ -1,16 +1,16 @@
 ---
 name: Feature request
-about: پیشنهاد قابلیت جدید
-title: "[Feature] "
-labels: enhancement
-assignees: ''
+about: Suggest an enhancement
+title: "feat: "
+labels: enhancement, needs-triage
 ---
 
-## مشکل / نیاز
-<!-- چرا این قابلیت لازم است؟ -->
+## Problem
+<!-- What user pain exists? -->
 
-## راه‌حل پیشنهادی
-<!-- توضیح کوتاه -->
+## Proposal
+<!-- How should it work? -->
 
-## جایگزین‌ها
-<!-- اگر گزینه‌های دیگری هم هست -->
+## Alternatives
+## Additional context
+<!-- mockups, links -->

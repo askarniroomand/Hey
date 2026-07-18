@@ -1,35 +1,58 @@
 # Security Policy
 
-## Secrets that must never be committed
+## Supported versions
 
-| Secret | Location | Example / placeholder only |
-|--------|----------|----------------------------|
-| App keys, JWT, DB password, One-API token, FCM | `backend/config/.env` | `backend/config/.env.example` |
-| Hosting env | `hosting/public_html/hey/config/.env` | `.env.example` |
-| Android SDK path | `android/local.properties` | local only |
-| Release keystore | `android/keystore.properties` + `*.jks` | never commit |
-| Firebase client config | `android/app/google-services.json` | use `google-services.json.example` |
-
-The root `.gitignore` blocks `**/.env`, keystores, `google-services.json`, APKs, logs, and upload/storage runtime files.
-
-## AI tokens
-
-- **One-API / OpenAI-style tokens stay on the server only.**
-- The Android app never embeds API keys; all AI calls go through the PHP backend.
+| Version | Supported |
+|:--------|:----------|
+| `1.0.x` / `main` | ✅ |
+| Pre-release forks | ❌ (best effort) |
 
 ## Reporting a vulnerability
 
-If you find a security issue (leaked credentials, auth bypass, injection, etc.):
+**Do not open a public issue.**
 
-1. **Do not** open a public issue with exploit details.
-2. Contact the maintainer privately (GitHub Security Advisory or Telegram support listed in README).
-3. Allow reasonable time for a fix before public disclosure.
+Contact: Telegram [@MRROBOT_DT](https://t.me/MRROBOT_DT)
 
-## Rotating credentials
+Include:
+- Description and impact
+- Reproduction steps
+- Affected version / commit
+- Whether user data is at risk
 
-If a secret was ever exposed:
+You should receive an acknowledgement within **72 hours**.
 
-1. Revoke/rotate the token (One-API, JWT secret, DB password, FCM, keystore if needed).
-2. Update production `.env` only on the server.
-3. Redeploy / restart PHP workers as needed.
-4. Force-logout sessions if JWT secret changed.
+## Secrets that must never be committed
+
+| Item | Reason |
+|:-----|:-------|
+| `.env` | DB credentials, JWT secrets, API keys |
+| `google-services.json` | Firebase project keys |
+| `*.jks` / keystores | App signing compromise |
+| `keystore.properties` | Signing passwords |
+| Production admin passwords | Account takeover |
+| Real user exports | Privacy / legal risk |
+
+Use `*.example` templates only.
+
+## Secure deployment checklist
+
+- [ ] Generate strong JWT secret (`openssl rand -hex 32`)
+- [ ] Change default admin password on first login
+- [ ] Disable directory listing on the web host
+- [ ] Serve API over HTTPS only
+- [ ] Restrict admin panel by network when possible
+- [ ] Keep Android `minSdk` / dependencies updated
+- [ ] Rotate FCM / OneAPI keys if leaked
+- [ ] Store backups encrypted when they contain PII
+
+## Application notes
+
+- AI provider tokens must remain **server-side only**
+- Rate-limit auth and AI endpoints
+- Validate and sanitize uploads
+- Prefer prepared statements for all SQL
+- Do not log Authorization headers or refresh tokens
+
+## Disclosure
+
+Coordinated disclosure preferred. Credit offered in CHANGELOG if desired by the reporter.

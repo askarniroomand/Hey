@@ -3,343 +3,367 @@
 <img src="assets/brand/logo-readme.png" width="140" alt="Hey AI Logo"/>
 
 # Hey AI
-### دستیار هوشمند شخصی فارسی · برند **DevDasht**
+### Persian smart personal assistant · by **DevDasht**
 
-**DevDasht AI** · یادآور NLP · تقویم سه‌گانه · آلارم غیرقابل‌نادیده
-
-<br/>
-
-[![Live Demo](https://img.shields.io/badge/🎮_Live_Demo-askarniroomand.github.io-7C4DFF?style=for-the-badge&labelColor=0A0E28)](https://askarniroomand.github.io/Hey/)
-[![Download APK](https://img.shields.io/badge/📲_Download_APK-v1.0.1-00BCD4?style=for-the-badge&labelColor=0A0E28)](https://github.com/askarniroomand/Hey/releases/download/v1.0.1/Hey-AI-v1.0.1-release.apk)
-[![GitHub Release](https://img.shields.io/badge/⭐_Star_on_GitHub-Hey-FFC107?style=for-the-badge&labelColor=0A0E28)](https://github.com/askarniroomand/Hey)
+Natural-language reminders · triple calendar · multi-layer alarms · admin panel  
+**Android (Kotlin + Compose) · PHP 8.3 · MySQL · MIT**
 
 <br/>
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-7C4DFF?style=flat-square&logo=opensourceinitiative&logoColor=white)](LICENSE)
-[![Android](https://img.shields.io/badge/Android-Kotlin_%2B_Compose-3DDC84?style=flat-square&logo=android&logoColor=white)](android/)
-[![PHP](https://img.shields.io/badge/Backend-PHP_8.3-777BB4?style=flat-square&logo=php&logoColor=white)](backend/)
-[![MySQL](https://img.shields.io/badge/Database-MySQL_8-4479A1?style=flat-square&logo=mysql&logoColor=white)](database/)
-[![AI](https://img.shields.io/badge/AI-DevDasht_AI-00BCD4?style=flat-square&logo=openai&logoColor=white)](docs/06-ai.md)
-[![RTL](https://img.shields.io/badge/UI-Persian_RTL-E91E63?style=flat-square)](#-ویژگی‌ها)
-[![Release](https://img.shields.io/github/v/release/askarniroomand/Hey?style=flat-square&color=7C4DFF)](https://github.com/askarniroomand/Hey/releases)
-[![Stars](https://img.shields.io/github/stars/askarniroomand/Hey?style=flat-square&color=FFC107)](https://github.com/askarniroomand/Hey/stargazers)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-GitHub_Pages-7C4DFF?style=for-the-badge&labelColor=0A0E28)](https://askarniroomand.github.io/Hey/)
+[![Download APK](https://img.shields.io/badge/Download_APK-v1.0.1-00BCD4?style=for-the-badge&labelColor=0A0E28)](https://github.com/askarniroomand/Hey/releases)
+[![License: MIT](https://img.shields.io/badge/License-MIT-7C4DFF?style=for-the-badge)](LICENSE)
+[![CI](https://img.shields.io/github/actions/workflow/status/askarniroomand/Hey/ci.yml?style=for-the-badge&label=CI)](https://github.com/askarniroomand/Hey/actions)
+[![Stars](https://img.shields.io/github/stars/askarniroomand/Hey?style=for-the-badge&color=FFC107)](https://github.com/askarniroomand/Hey/stargazers)
 
 <br/>
 
 <img src="assets/brand/social-banner.jpg" alt="Hey AI — Persian Smart Assistant by DevDasht" width="100%"/>
 
 <p>
-  <b>Open Source</b> · Production Ready · Android Native + PHP 8.3 + MySQL<br/>
-  هیچ API token یا سکرتی در ریپو نیست — فقط کد و نمونه‌ی نصب.
+  <b>Open Source</b> · Production-oriented structure · No API secrets in the repository
 </p>
+
+[English](#hey-ai) · [فارسی](#-فارسی)
 
 </div>
 
 ---
 
-## 🚀 شروع در ۳۰ ثانیه
+# Hey AI
 
-<table>
-<tr>
-<td width="33%" align="center">
-
-### ① دمو
-بدون نصب، همین الان امتحان کن
-
-[**▶ Live Demo**](https://askarniroomand.github.io/Hey/)
-
-</td>
-<td width="33%" align="center">
-
-### ② APK
-دانلود و نصب روی گوشی
-
-[**📲 v1.0.1 Release**](https://github.com/askarniroomand/Hey/releases/tag/v1.0.1)
-
-</td>
-<td width="33%" align="center">
-
-### ③ سورس
-کلون کن و بساز
-
-[**💻 Repository**](https://github.com/askarniroomand/Hey)
-
-</td>
-</tr>
-</table>
-
-```bash
-git clone https://github.com/askarniroomand/Hey.git
-cd Hey
-# دمو محلی:
-cd demo && python3 -m http.server 8080
-```
+**Hey AI** is a Persian-first personal assistant that turns natural language into structured reminders, with a native Android client, a modular PHP API, and an operations-ready admin panel.
 
 ---
 
-## ✨ ویژگی‌ها
+## Features
 
-<table>
-<tr>
-<td width="50%">
-
-### 🧠 DevDasht AI
-ثبت هشدار با **زبان طبیعی فارسی**  
-«فردا ساعت ۵ برو دکتر» → هشدار آماده
-
-</td>
-<td width="50%">
-
-### 📅 تقویم سه‌گانه
-**شمسی · میلادی · قمری**  
-نمای ماه / هفته / روز + DatePicker فارسی
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### 🚨 آلارم چندلایه
-تمام‌صفحه · ویبره · **فلش** · TTS  
-Snooze + Re-alert زنجیره‌ای تا ۳ بار + FCM
-
-</td>
-<td width="50%">
-
-### 🎭 ۸ شخصیت AI
-طنز · رسمی · دوستانه · گیمر  
-استاد · ربات · مادربزرگ · رئیس
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### 🎛️ پنل مدیریت
-کاربران · تبلیغات · اعلان · AI Center  
-لاگ · بکاپ · نقش و دسترسی · Swagger
-
-</td>
-<td width="50%">
-
-### 🔐 امنیت Production
-JWT · Rate Limit · Secret فقط سرور  
-توکن AI **هرگز** داخل اپ نیست
-
-</td>
-</tr>
-</table>
+| Feature | Description |
+|:--------|:------------|
+| **DevDasht AI NLP** | Persian phrases → structured reminders (“فردا ساعت ۵ برو دکتر”) |
+| **Triple calendar** | Jalali · Gregorian · Hijri with month/week/day views |
+| **Multi-layer alarms** | Fullscreen · vibration · flash · TTS · snooze · re-alert · FCM |
+| **AI personas** | Multiple assistant tones (fun, formal, coach, …) |
+| **Admin panel** | Users · ads · notifications · AI center · logs · backups · roles |
+| **Production security** | JWT access/refresh · rate limits · server-side AI keys only |
+| **Hosting pack** | Shared-host friendly tree under `hosting/` |
+| **Live demo** | Static interactive preview on GitHub Pages |
 
 <details>
-<summary><b>📋 لیست کامل قابلیت‌ها</b></summary>
+<summary><b>Full capability list</b></summary>
 
-<br/>
-
-- ثبت / ویرایش / حذف هشدار با اولویت، رنگ، دسته، لوکیشن، فایل
-- یادآوری‌های چندزمانه (۵/۱۰/۳۰ دقیقه، ساعت، روز، هفته، دلخواه)
-- ویجت «امروز» همگام با Room
-- Onboarding: نام، سن، جنسیت، تم، صدا، شخصیت
-- احراز هویت JWT (Access + Refresh)
-- تبلیغات Banner / Interstitial / Native / Reward
-- Crashlytics · FCM · Admin broadcast
-- بسته آماده هاست اشتراکی (`hosting/`)
+- Create / edit / delete reminders with priority, color, category, location, attachments
+- Multi-offset reminder chains (5/10/30 minutes, hours, days, weeks, custom)
+- Home-screen “today” widget synced with Room
+- Onboarding: name, age, gender, theme, voice, persona
+- Banner / interstitial / native / rewarded ad slots (configurable)
+- Crash reporting hooks · FCM · admin broadcast
+- OpenAPI + Swagger UI for the HTTP API
 
 </details>
 
 ---
 
-## 🏗 معماری
+## Tech stack
 
-```mermaid
-flowchart LR
-  subgraph Client["📱 Android"]
-    UI[Compose UI]
-    Room[(Room)]
-    FCM[FCM]
-  end
-
-  subgraph Server["☁️ PHP 8.3 API"]
-    API[REST + JWT]
-    AI[OneApiService]
-    ADM[Admin Panel]
-  end
-
-  subgraph Data["🗄️ MySQL 8"]
-    DB[(hey_db)]
-  end
-
-  UI --> API
-  Room -. sync .-> API
-  FCM --> UI
-  API --> DB
-  API --> AI
-  ADM --> API
-```
-
-| لایه | تکنولوژی |
-|:-----|:---------|
-| **Mobile** | Kotlin · Jetpack Compose · Hilt · Room · WorkManager · FCM |
-| **API** | PHP 8.3 · Modular Controllers · JWT · Rate Limit · Cron |
-| **DB** | MySQL 8 · Migrations · Seeds · Procedures |
-| **AI** | One-API (`gpt-4.1-nano` / `mini`) — **server-side only** |
-| **Admin** | Bootstrap 5 · RTL · Ajax · Chart.js |
-| **Min / Target SDK** | 26 / **35** |
+| Layer | Stack |
+|:------|:------|
+| Mobile | Kotlin · Jetpack Compose · Room · Hilt · FCM |
+| API | PHP 8.3 · custom modular core · JWT · middleware |
+| Database | MySQL 8 · SQL migrations |
+| Admin | PHP views · RTL CSS |
+| Docs | Markdown · OpenAPI |
+| Demo | Static HTML |
 
 ---
 
-## 📂 ساختار پروژه
+## Architecture
 
 ```text
-Hey/
-├── 🎮 demo/          دموی تعاملی (GitHub Pages)
-├── 📱 android/       اپ Kotlin + Compose
-├── ⚙️  backend/       REST API PHP 8.3
-├── 🛠️  admin/         پنل مدیریت
-├── 🗄️  database/      Schema · Migrations · Seeds
-├── ☁️  hosting/       بسته آپلود هاست
-├── 📦 releases/      APK نمونه نصب
-├── 📚 docs/          معماری · API · امنیت · Roadmap
-├── 🎨 assets/brand/  لوگو و بنر
-└── 🔒 SECURITY.md    سیاست سکرت‌ها
+┌──────────────┐     HTTPS/JSON      ┌────────────────┐
+│  Android App │ ──────────────────► │  PHP API        │
+│  Compose UI  │ ◄────────────────── │  modules/*      │
+│  Room cache  │                     │  services/*     │
+└──────────────┘                     └───────┬────────┘
+                                             │
+┌──────────────┐                             ▼
+│ Admin Panel  │ ──────────────────►    MySQL 8
+└──────────────┘                     cron: push, backup,
+                                     cleanup, AI digest
 ```
+
+| Module | Responsibility |
+|:-------|:---------------|
+| `Auth` | Register/login, JWT issue/refresh |
+| `Reminder` | CRUD + scheduling metadata |
+| `AI` | NLP parse via server-side provider |
+| `Admin` | Dashboard & operations |
+| `Ads` / `File` / `User` | Supporting domains |
+
+Deep dives: [`docs/02-architecture.md`](docs/02-architecture.md) · [`docs/05-api.md`](docs/05-api.md)
 
 ---
 
-## 📲 دانلود APK
+## Screenshots
 
-<div align="center">
+> **Placeholder — add device frames under `docs/media/`.**
 
-| فایل | نسخه | لینک |
-|:-----|:----:|:----:|
-| `Hey-AI-v1.0.1-release.apk` | **1.0.1** | [⬇️ دانلود مستقیم](https://github.com/askarniroomand/Hey/releases/download/v1.0.1/Hey-AI-v1.0.1-release.apk) |
-| همه نسخه‌ها | — | [Releases](https://github.com/askarniroomand/Hey/releases) |
-
-**حداقل اندروید:** 8.0 (API 26)
-
-</div>
-
-1. APK را روی گوشی دانلود کنید  
-2. **Install unknown apps** را برای مرورگر فعال کنید  
-3. نصب و اجرا  
-
-> برای ورود / AI / همگام‌سازی، بک‌اند باید روی سرور شما بالا باشد.  
-> راهنما: [releases/README.md](releases/README.md)
+| Home | Reminder editor | Alarm | Admin |
+|:----:|:---------------:|:----:|:-----:|
+| ![Home](docs/media/shot-home.png) | ![Editor](docs/media/shot-editor.png) | ![Alarm](docs/media/shot-alarm.png) | ![Admin](docs/media/shot-admin.png) |
 
 ---
 
-## ⚡ نصب سریع (توسعه‌دهنده)
+## Requirements
 
-### ۱) دیتابیس
+### Android build
+- Android Studio Hedgehog+ (or recent stable)
+- JDK 17
+- Android SDK 34+
+- Optional: Firebase project for FCM / Crashlytics
+
+### API / admin
+- PHP 8.3+
+- MySQL 8+
+- HTTPS-capable host (Apache/Nginx)
+- `openssl`, `pdo_mysql`, `json`, `mbstring` extensions
+
+### Demo only
+- Any static file server (or GitHub Pages)
+
+---
+
+## Installation
+
+### 30-second paths
+
+| Path | Action |
+|:-----|:-------|
+| Demo | [Open live demo](https://askarniroomand.github.io/Hey/) |
+| APK | [Download release](https://github.com/askarniroomand/Hey/releases) |
+| Source | Clone steps below |
+
 ```bash
-mysql -u root -p < database/schema.sql
-mysql -u root -p hey_db < database/seeds/seed.sql
+git clone https://github.com/askarniroomand/Hey.git
+cd Hey
+
+# Static demo
+cd demo && python3 -m http.server 8080
 ```
 
-### ۲) بک‌اند
+### Backend (development)
+
 ```bash
-cp backend/config/.env.example backend/config/.env
-# DB · JWT_SECRET · ONE_API_TOKEN · FCM را پر کنید
-# DocumentRoot → backend/public
-php backend/tests/run.php
+cd backend
+# 1) Create DB and import database/schema.sql (or migrations)
+# 2) Copy env example → configure DSN + JWT secret
+# 3) Point document root to backend/public
+php -S 0.0.0.0:8080 -t public
 ```
 
-### ۳) پنل
-```
-https://your-domain.com/admin/
-# پیش‌فرض: admin / Admin@123456  ← حتماً عوض کنید
-```
+### Android
 
-### ۴) اندروید
 ```bash
 cd android
-# google-services.json از Firebase (docs/10-firebase-setup.md)
-# BASE_URL را تنظیم کنید
+# Add local google-services.json from Firebase (never commit real file)
 ./gradlew assembleDebug
 ```
 
-📖 [INSTALL.md](INSTALL.md) · [HOSTING-GUIDE-FA.md](HOSTING-GUIDE-FA.md)
+### Shared hosting
+
+See [HOSTING-GUIDE-FA.md](./HOSTING-GUIDE-FA.md) and the `hosting/` package.
+
+Complete guide: [INSTALL.md](./INSTALL.md)
 
 ---
 
-## 🔐 امنیت
+## Usage
 
-<div align="center">
+### End users (app)
+1. Install APK or build debug
+2. Complete onboarding
+3. Type a Persian natural-language reminder or use the form UI
+4. Allow notification / exact-alarm permissions for reliable alerts
 
-**هیچ API token · رمز دیتابیس · JWT secret · keystore در گیت commit نمی‌شود.**
+### Operators (admin)
+1. Deploy API + import schema
+2. Set admin password via `scripts/set_admin_password.php`
+3. Open admin login · manage users, ads, broadcasts, backups
 
-</div>
+### API example
 
-| فایل | وضعیت |
-|:-----|:------|
-| `backend/config/.env` | 🚫 gitignore — از `.env.example` |
-| `android/keystore*.jks` | 🚫 gitignore |
-| `google-services.json` | 🚫 gitignore — فقط `.example` |
-| `releases/*.apk` | ✅ نمونه عمومی نصب |
+```bash
+# Login
+curl -s -X POST https://YOUR_HOST/api/auth/login \
+  -H 'Content-Type: application/json' \
+  -d '{"username":"demo","password":"secret"}'
 
-جزئیات: **[SECURITY.md](SECURITY.md)**
+# Create reminder (Bearer token)
+curl -s -X POST https://YOUR_HOST/api/reminders \
+  -H "Authorization: Bearer $TOKEN" \
+  -H 'Content-Type: application/json' \
+  -d '{"title":"Doctor","due_at":"2026-07-20T17:00:00+03:30"}'
+```
 
----
-
-## 📚 مستندات
-
-| | سند |
-|:--:|:----|
-| 01 | [تحلیل و نیازمندی‌ها](docs/01-analysis.md) |
-| 02 | [معماری سیستم](docs/02-architecture.md) |
-| 03 | [ساختار پوشه‌ها](docs/03-folder-structure.md) |
-| 04 | [ERD](docs/04-erd.md) |
-| 05 | [API](docs/05-api.md) |
-| 06 | [DevDasht AI](docs/06-ai.md) |
-| 07 | [امنیت](docs/07-security.md) |
-| 08 | [Roadmap](docs/08-roadmap.md) |
-| — | [OpenAPI / Swagger](docs/openapi.yaml) |
-| — | [مشارکت](CONTRIBUTING.md) |
+OpenAPI: [`docs/openapi.yaml`](docs/openapi.yaml) · Swagger UI under `backend/public/swagger.html`
 
 ---
 
-## 🛤 Roadmap (خلاصه)
+## Configuration
+
+| Setting | Location | Notes |
+|:--------|:---------|:------|
+| DB DSN / credentials | `.env` / host config | Never commit |
+| JWT secret | server env | Long random string |
+| AI provider key | server only | Never ship inside the APK |
+| FCM | Firebase + server | Use example JSON in git |
+| Ad unit IDs | admin / config | Prefer remote config |
+| App API base URL | Android build config | Point to your host |
+
+---
+
+## Project structure
 
 ```text
-✅ v1.0  — Core reminders · AI NLP · Calendar · Admin · Release APK
-🔜 v1.1  — Widget polish · Offline-first improvements
-🔮 v2.0  — iOS / multi-device sync · Advanced digests
+Hey/
+├── android/                 # Kotlin application
+├── backend/                 # PHP API (canonical server code)
+│   ├── core/ middleware/ modules/ services/
+│   ├── public/              # front controller + swagger
+│   └── tests/
+├── admin/                   # Admin UI (dev tree)
+├── database/                # schema · migrations · seeds
+├── demo/                    # GitHub Pages interactive demo
+├── docs/                    # Architecture, API, security, roadmap
+├── hosting/                 # Shared-host deploy bundle
+├── releases/                # Public APK artifacts
+├── scripts/                 # DB helpers
+├── CONTRIBUTING.md
+├── SECURITY.md
+├── CODE_OF_CONDUCT.md
+├── CHANGELOG.md
+└── LICENSE
 ```
 
 ---
 
-## 🤝 مشارکت
+## Roadmap
 
-PR و Issue باز است — خوشحال می‌شیم کمک کنی.
+- [x] MVP Android + API + admin
+- [x] NLP reminder capture
+- [x] Public demo + APK release
+- [x] Security / contributing baselines
+- [ ] Broader automated test coverage in CI
+- [ ] English UI pack (optional language toggle)
+- [ ] Widget polish + offline conflict resolution
+- [ ] Hardened rate limits & abuse controls
 
-1. Fork → Branch → Commit (**بدون سکرت**) → PR  
-2. قالب‌ها: [Bug](.github/ISSUE_TEMPLATE/bug_report.md) · [Feature](.github/ISSUE_TEMPLATE/feature_request.md)  
-3. راهنما: [CONTRIBUTING.md](CONTRIBUTING.md)
+See [`docs/08-roadmap.md`](docs/08-roadmap.md).
 
 ---
 
-## 📄 مجوز
+## Future plans
 
-<div align="center">
+1. Public plugin system for reminder channels
+2. End-to-end encrypted backup export
+3. Tablet layouts
+4. Contributor “good first issue” board
+5. Rename discussion: package id vs public name consistency
 
-**[MIT License](LICENSE)** © 2026 **DevDasht** / [askarniroomand](https://github.com/askarniroomand)
+---
 
-آزاد برای استفاده، فورک و توسعه — فقط سکرت‌های واقعی را پخش نکنید.
+## Known issues
 
-<br/>
+| Issue | Severity | Notes |
+|:------|:---------|:------|
+| `hosting/public_html` can drift from `backend/` + `admin/` | Medium | Prefer generate-from-source script (planned) |
+| Android tests are thin | Medium | Accepting PRs |
+| AI quality depends on provider & prompt | Medium | Server-side only — swap provider carefully |
+| Exact alarms restricted on some OEMs | Medium | Document OEM permission steps |
 
-[![Star History](https://img.shields.io/github/stars/askarniroomand/Hey?style=social)](https://github.com/askarniroomand/Hey/stargazers)
-&nbsp;
-[![Forks](https://img.shields.io/github/forks/askarniroomand/Hey?style=social)](https://github.com/askarniroomand/Hey/network/members)
+---
 
-**ساخته‌شده با 💜 برای کاربران فارسی‌زبان**
+## FAQ
 
-<br/>
+<details>
+<summary><b>Is this production ready?</b></summary>
 
-<sub>
-  <a href="https://askarniroomand.github.io/Hey/">Demo</a> ·
-  <a href="https://github.com/askarniroomand/Hey/releases">Releases</a> ·
-  <a href="docs/">Docs</a> ·
-  <a href="SECURITY.md">Security</a>
-</sub>
+The structure is production-oriented. You must still configure secrets, HTTPS, backups, and monitoring for your environment.
+</details>
 
-</div>
+<details>
+<summary><b>Where do AI keys live?</b></summary>
+
+Only on the server. The Android app must never embed provider tokens.
+</details>
+
+<details>
+<summary><b>Can I use it without AI?</b></summary>
+
+Yes — manual reminder forms still work if AI endpoints are disabled.
+</details>
+
+<details>
+<summary><b>Why is the repo named Hey?</b></summary>
+
+Product name is Hey AI under the DevDasht brand. A future rename to `hey-ai` may improve discoverability.
+</details>
+
+<details>
+<summary><b>How do I report security issues?</b></summary>
+
+Privately via Telegram — see SECURITY.md.
+</details>
+
+---
+
+## Contributing
+
+Please read [CONTRIBUTING.md](./CONTRIBUTING.md) and [CODE_OF_CONDUCT.md](./CODE_OF_CONDUCT.md).
+
+1. Fork + branch  
+2. Make changes without secrets  
+3. Open a PR with screenshots for UI work  
+
+---
+
+## Changelog
+
+See [CHANGELOG.md](./CHANGELOG.md) and GitHub Releases.
+
+---
+
+## License
+
+MIT © Askar Niroomand / DevDasht — [LICENSE](./LICENSE)
+
+---
+
+## Contact
+
+| Channel | Link |
+|:--------|:-----|
+| Author | [github.com/askarniroomand](https://github.com/askarniroomand) |
+| Telegram | [t.me/MRROBOT_DT](https://t.me/MRROBOT_DT) |
+| Live demo | https://askarniroomand.github.io/Hey/ |
+
+---
+
+<a id="-فارسی"></a>
+
+## فارسی
+
+**Hey AI** دستیار هوشمند شخصی فارسی است: یادآور با زبان طبیعی، تقویم شمسی/میلادی/قمری، آلارم چندلایه، اپ اندروید بومی و API ماژولار PHP.
+
+| شروع سریع | لینک |
+|:----------|:-----|
+| دمو | https://askarniroomand.github.io/Hey/ |
+| APK | [Releases](https://github.com/askarniroomand/Hey/releases) |
+| نصب کامل | [INSTALL.md](./INSTALL.md) |
+| هاست اشتراکی | [HOSTING-GUIDE-FA.md](./HOSTING-GUIDE-FA.md) |
+
+مشارکت: [CONTRIBUTING.md](./CONTRIBUTING.md) · امنیت: [SECURITY.md](./SECURITY.md)
+
+---
+
+<p align="center"><sub>Built with care for Persian users · Star the repo if it helps you</sub></p>

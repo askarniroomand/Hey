@@ -1,15 +1,31 @@
-## خلاصه
-<!-- چه تغییری و چرا -->
+## Summary
+<!-- What & why -->
 
-## نوع تغییر
-- [ ] باگ‌فیکس
-- [ ] قابلیت جدید
-- [ ] مستندات
-- [ ] ریفکتور / پرفورمنس
+## Type
+- [ ] Bug fix
+- [ ] Feature
+- [ ] Docs
+- [ ] Refactor
+- [ ] Tests
+- [ ] Chore / CI
 
-## چک‌لیست
-- [ ] سکرت / `.env` / keystore / توکن commit نشده
-- [ ] اگر API عوض شده، docs/openapi به‌روز است
-- [ ] تست محلی (در صورت امکان) پاس شده
+## Area
+- [ ] Android
+- [ ] Backend API
+- [ ] Admin
+- [ ] Demo / docs
+- [ ] Hosting pack
 
-## اسکرین‌شات (اختیاری)
+## Test plan
+- [ ] Steps:
+  1.
+  2.
+- [ ] Screenshots attached (UI)
+
+## Security
+- [ ] No secrets, keystores, or production configs in the diff
+- [ ] Migrations are backward-safe or documented
+
+## Checklist
+- [ ] CONTRIBUTING.md followed
+- [ ] Docs / CHANGELOG updated if needed
